@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="/src/output.css">
+</head>
+<body class="bg-gray-900 text-white">
+
+  <!-- Player One Name -->
+  <div class="box1 max-w-md mx-auto text-center bg-black rounded-lg mt-10 p-6">
+    <h1 class="firstHeading text-2xl font-bold mb-4">Welcome To The Number Guessing Game</h1>
+    <input type="text" placeholder="Enter Player One Name" class="firstInput border-2 border-gray-300 rounded-md p-2 w-full mb-2">
+    <p class="firstError text-red-500 font-semibold"></p>
+    <button class="firstBtn bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Submit Name</button>
+  </div>
+
+  <!-- Player One Number -->
+  <div class="box2 hidden max-w-md mx-auto text-center bg-black rounded-lg mt-10 p-6 ">
+    <h1 class="secondHeading text-2xl font-bold mb-4"></h1>
+    <input type="number" placeholder="Enter Player One Number (1-10)" class="secondInput border-2 border-gray-300 rounded-md p-2 w-full mb-2">
+    <p class="secondError text-red-500 font-semibold"></p>
+    <button class="secondBtn bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Submit Number</button>
+  </div>
+
+  <!-- Player Two Name -->
+  <div class="box3 hidden max-w-md mx-auto text-center bg-black rounded-lg mt-10 p-6 ">
+    <h1 class="thirdHeading text-2xl font-bold mb-4"></h1>
+    <input type="text" placeholder="Enter Player Two Name" class="thirdInput border-2 border-gray-300 rounded-md p-2 w-full mb-2">
+    <p class="thirdError text-red-500 font-semibold"></p>
+    <button class="thirdBtn bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Submit Name</button>
+  </div>
+
+  <!-- Player Two Number -->
+  <div class="box4 hidden max-w-md mx-auto text-center bg-black rounded-lg mt-10 p-6 ">
+    <h1 class="fourthHeading text-2xl font-bold mb-4"></h1>
+    <input type="number" placeholder="Enter Player Two Number (1-10)" class="fourthInput border-2 border-gray-300 rounded-md p-2 w-full mb-2">
+    <p class="fourthError text-red-500 font-semibold"></p>
+    <button class="fourthBtn bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Submit Number</button>
+  </div>
+
+  <!--Part-5 (Winner Box)-->
+<div class="box5 max-w-md mx-auto text-center bg-black rounded-lg mt-10 p-6 hidden">
+  <h1 class="winnerHeading text-3xl font-bold mb-4"></h1>
+  <p class="winnerMessage text-lg font-semibold text-green-400"></p>
+</div>
+
+
+  <script src="/script.js"></script>
+</body>
+</html>
